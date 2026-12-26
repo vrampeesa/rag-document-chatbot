@@ -1,0 +1,11 @@
+﻿pair,version,question,correct_answer,my_prediction,bot_answer,result,answer_in_sources,notes
+1,description,What did the priest say the heart foretold?,"Defeat for Rome, triumph for the sons of the heather",,"The priest exclaimed that the heart foretold ""defeat for the arms of Rome! Triumph for the sons of the heather!""",correct,yes,question suggested by Claude
+1,name,What did Gonar say the heart foretold?,"Defeat for Rome, triumph for the sons of the heather",,I don't have that information in the document.,failed,no,question suggested by Claude
+2,description,What did the stranger wear on his feet?,Sandals of curious make,,The stranger wore sandals of curious make on his feet.,correct,yes,question suggested by Claude
+2,name,What did Kull wear on his feet?,Sandals of curious make,,I don't have that information in the document.,failed,no,question suggested by Claude
+3,description,How tall was the fourth man compared with the others?,Nearly a head taller,,The fourth man was nearly a head taller than the others.,correct,yes,question suggested by Claude
+3,name,How tall was Cormac compared with the others?,Nearly a head taller,,I don't have that information in the document.,failed,no,question suggested by Claude
+4,description,What was the tall gaunt warrior's mantle made of?,Wolfskin,,I don't have that information in the document.,failed,no,question suggested by Claude
+4,name,What was Wulfhere's mantle made of?,Wolfskin,,Wulfhere's mantle was made of wolfskin.,correct,yes,question suggested by Claude
+5,description,What did Wulfhere throw at the Atlantean?,A stone,,Wulfhere threw a stone at the Atlantean.,correct,yes,question suggested by Claude
+5,name,What did Wulfhere throw at Kull?,A stone,,Wulfhere threw a stone at Kull.,correct,yes,question suggested by Claude

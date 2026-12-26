@@ -90,12 +90,12 @@ while True:
         break
 
     # Show sources from last answer
-    if user_input.lower() == "sources":
+    if user_input.lower() in ("source", "sources"):
         if last_retrieved_chunks:
             print("\n📄 Sources used for last answer:")
             for i, chunk in enumerate(last_retrieved_chunks):
                 print(f"\n[Source {i+1}] Page {chunk.metadata['page']+1}:")
-                print(chunk.page_content[:300])
+                print(chunk.page_content)
             print()
         else:
             print("No sources yet — ask a question first!\n")
